@@ -1,4 +1,4 @@
-FROM php:8-apache 
+FROM php:8-apache@sha256:e3165d36189834070b41574d388dbd831cc5ecfefe0e925e2bcc49dfdf42fca5 
 ENV APACHE_DOCUMENT_ROOT /var/www/html/public
 
 WORKDIR /var/www/html
